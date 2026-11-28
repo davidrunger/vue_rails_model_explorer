@@ -25,6 +25,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
+    "@typescript/typescript6": "^6.0.2",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/language-plugin-pug": "^3.0.0",
     "prettier": "^3.5.3",
