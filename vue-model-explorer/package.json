@@ -1,6 +1,6 @@
 {
   "name": "@davidrunger/vue-model-explorer",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "Render info about your Rails models in a keyboard-navigable linked graph.",
   "author": "David Runger",
   "type": "module",
