@@ -1,3 +1,7 @@
+## v0.3.4 (2026-11-28)
+
+- Update dependencies, including `@vueuse/core` to v15.
+
 ## v0.3.3 (2026-05-16)
 
 - Update types location.
