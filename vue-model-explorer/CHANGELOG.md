@@ -1,6 +1,14 @@
-## v0.3.4 (2026-11-28)
+## v0.3.5 (2026-11-28)
 
 - Update dependencies, including `@vueuse/core` to v15.
+
+### Internal
+
+- Fix declaration generation with TypeScript 7.
+
+## v0.3.4 (2026-11-28, not published)
+
+- The package build failed before npm publishing.
 
 ## v0.3.3 (2026-05-16)
 
