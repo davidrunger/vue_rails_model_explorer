@@ -32,7 +32,7 @@ importers:
         version: 6.0.2
       '@vitejs/plugin-vue':
         specifier: ^6.0.0
-        version: 6.1.0(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))(vue@3.5.46(typescript@7.0.2))
+        version: 6.1.1(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))(vue@3.5.46(typescript@7.0.2))
       '@vue/language-plugin-pug':
         specifier: ^3.0.0
         version: 3.3.14
@@ -883,8 +883,8 @@ packages:
     resolution: {integrity: sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==}
     hasBin: true
 
-  '@vitejs/plugin-vue@6.1.0':
-    resolution: {integrity: sha512-iRZJ4RVEnrQBIxfpJFFu5cJut0VN0ukptYXY7Vyl61z6F1p/r5Sfj2NxaJ3Y8eCPy3qurm2At9g4NN7kK++2fw==}
+  '@vitejs/plugin-vue@6.1.1':
+    resolution: {integrity: sha512-ESHe2nVa454xILK3YHLF0NCbtk6CMib3VdxAcGuyis1P6amD5WtTxkPXrQc6s6NtGzqz/Nf9aNA22wJJA8rK7g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -2247,7 +2247,7 @@ snapshots:
     dependencies:
       '@typescript/old': typescript@6.0.3
 
-  '@vitejs/plugin-vue@6.1.0(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))(vue@3.5.46(typescript@7.0.2))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))(vue@3.5.46(typescript@7.0.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
       vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)
