@@ -26,13 +26,13 @@ importers:
     devDependencies:
       '@tailwindcss/vite':
         specifier: 4.3.5
-        version: 4.3.5(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))
+        version: 4.3.5(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
       '@typescript/typescript6':
         specifier: ^6.0.2
         version: 6.0.2
       '@vitejs/plugin-vue':
         specifier: ^6.0.0
-        version: 6.1.1(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))(vue@3.5.47(typescript@7.0.2))
+        version: 6.1.1(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))(vue@3.5.47(typescript@7.0.2))
       '@vue/language-plugin-pug':
         specifier: ^3.0.0
         version: 3.4.1
@@ -44,7 +44,7 @@ importers:
         version: 3.0.4
       sass:
         specifier: ^1.86.0
-        version: 1.108.2
+        version: 1.109.0
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -53,10 +53,10 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.0.1
-        version: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)
+        version: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)
       vite-plugin-dts:
         specifier: ^5.0.0
-        version: 5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))
+        version: 5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
       vue:
         specifier: ^3.5.13
         version: 3.5.47(typescript@7.0.2)
@@ -907,9 +907,6 @@ packages:
   '@volar/source-map@2.4.28':
     resolution: {integrity: sha512-yX2BDBqJkRXfKw8my8VarTyjv48QwxdJtvRgUpNE5erCsgEUdI2DsLbpa+rOQVAJYshY99szEcRDmyHbF10ggQ==}
 
-  '@volar/source-map@2.4.32':
-    resolution: {integrity: sha512-RtDBL6WaJZC2k2H1ivuaqlaya+7jJ3XYU7xM4gjlD6gy0CyjmSUyyjllBCrOD9KdRPxKyVE9yeL6m9dZLKPY+A==}
-
   '@volar/source-map@2.4.33':
     resolution: {integrity: sha512-wyixlrG2LrwZ3SdQSMn5MZV4++j5BjD7Q0gxaHW1I3XBjXfMN5Dvs7vQvaJJu5n6+xFi0ruGyZK5sprlcYzCsw==}
 
@@ -1479,8 +1476,8 @@ packages:
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
-  sass@1.108.2:
-    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
+  sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -2160,12 +2157,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)
+      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)
 
   '@types/argparse@1.0.38':
     optional: true
@@ -2241,10 +2238,10 @@ snapshots:
     dependencies:
       '@typescript/old': typescript@6.0.3
 
-  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))(vue@3.5.47(typescript@7.0.2))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))(vue@3.5.47(typescript@7.0.2))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)
+      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)
       vue: 3.5.47(typescript@7.0.2)
 
   '@volar/language-core@2.4.28':
@@ -2265,8 +2262,6 @@ snapshots:
       typescript: 7.0.2
 
   '@volar/source-map@2.4.28': {}
-
-  '@volar/source-map@2.4.32': {}
 
   '@volar/source-map@2.4.33': {}
 
@@ -2933,11 +2928,11 @@ snapshots:
       fsevents: 2.3.3
     optional: true
 
-  sass@1.108.2:
+  sass@1.109.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
     optionalDependencies:
       '@parcel/watcher': 2.6.0
 
@@ -3015,7 +3010,7 @@ snapshots:
   universalify@2.0.1:
     optional: true
 
-  unplugin-dts@1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)):
+  unplugin-dts@1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)):
     dependencies:
       '@rollup/pluginutils': 5.4.0(rollup@4.55.1)
       '@volar/typescript': 2.4.28(typescript@7.0.2)
@@ -3033,7 +3028,7 @@ snapshots:
       esbuild: 0.27.2
       rolldown: 1.3.4
       rollup: 4.55.1
-      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)
+      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -3049,13 +3044,13 @@ snapshots:
       punycode: 2.3.1
     optional: true
 
-  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)):
+  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)):
     dependencies:
-      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2))
+      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.3.4)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
     optionalDependencies:
       '@microsoft/api-extractor': 7.52.8
       rollup: 4.55.1
-      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2)
+      vite: 8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)
     transitivePeerDependencies:
       - '@rspack/core'
       - '@vue/language-core'
@@ -3065,7 +3060,7 @@ snapshots:
       - typescript
       - webpack
 
-  vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.108.2):
+  vite@8.4.1(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -3077,7 +3072,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
-      sass: 1.108.2
+      sass: 1.109.0
 
   void-elements@3.1.0: {}
 
