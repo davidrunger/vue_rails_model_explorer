@@ -56,13 +56,13 @@ importers:
         version: 8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)
       vite-plugin-dts:
         specifier: ^5.0.0
-        version: 5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
+        version: 5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.2)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
       vue:
         specifier: ^3.5.13
         version: 3.5.47(typescript@7.0.2)
       vue-tsc:
         specifier: ^3.0.1
-        version: 3.4.1(typescript@7.0.2)
+        version: 3.4.2(typescript@7.0.2)
 
 packages:
 
@@ -938,8 +938,8 @@ packages:
   '@vue/compiler-ssr@3.5.47':
     resolution: {integrity: sha512-7Ck+2eIkftCCw/07GaGJhPoH5UB2GLmP4XQz5BjyVyuL0CEKw0WQvLVb0iTdhMsSdcvcWfKTC+/Tf/NJGOa27w==}
 
-  '@vue/language-core@3.4.1':
-    resolution: {integrity: sha512-xY85jN20QD7ixRF0vKxm2LsQrD6zNHkP9uQe056lA1hm8JS92prpABJkeBI7NVm28FqlKv+xtvq6zrTMKsVcqw==}
+  '@vue/language-core@3.4.2':
+    resolution: {integrity: sha512-2ocHzQNw92bumdNmGtjSkYar1qSWMMSRWq7pY/7nxrKNUJR1Lr3w8G0LCdmHnoN9W2k5yQTzjTUFkFhyeHS9sw==}
 
   '@vue/language-plugin-pug@3.4.2':
     resolution: {integrity: sha512-3mbKiBa48UwYmZoD0NsJmbnQ/WsqAIO+a8ViNYHhB2LJbV6KHNwcb0CIZE/hGlFT66AETBIpdKUbx3QiLbYIKA==}
@@ -1675,8 +1675,8 @@ packages:
   vscode-uri@3.1.0:
     resolution: {integrity: sha512-/BpdSx+yCQGnCvecbyXdxHDkuk55/G3xwnC0GqY4gmQ3j+A+g8kzzgB4Nk/SINjqn6+waqw3EgbVF2QKExkRxQ==}
 
-  vue-tsc@3.4.1:
-    resolution: {integrity: sha512-0ACJCrew8n0/eEMGcLNlBii7rBfQ4DK8l0SnNtA7PC9M91rCkRw9daYBkakAShJwOMhJPxOa6dgKA+m6qtIzsQ==}
+  vue-tsc@3.4.2:
+    resolution: {integrity: sha512-yP4id+7jiAOdSDa8eSoVEfjIhtnrq9k9f4EgL/NnxfVHuc8cIzAw2niJjwoJ1KZJht1dJUbVN4eWDsT5EZNVnA==}
     hasBin: true
     peerDependencies:
       typescript: '>=5.0.0'
@@ -2316,7 +2316,7 @@ snapshots:
       '@vue/compiler-dom': 3.5.47
       '@vue/shared': 3.5.47
 
-  '@vue/language-core@3.4.1':
+  '@vue/language-core@3.4.2':
     dependencies:
       '@volar/language-core': 2.4.33
       '@vue/compiler-dom': 3.5.47
@@ -3020,7 +3020,7 @@ snapshots:
   universalify@2.0.1:
     optional: true
 
-  unplugin-dts@1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)):
+  unplugin-dts@1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.2)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)):
     dependencies:
       '@rollup/pluginutils': 5.4.0(rollup@4.55.1)
       '@volar/typescript': 2.4.28(typescript@7.0.2)
@@ -3034,7 +3034,7 @@ snapshots:
       unplugin: 2.3.11
     optionalDependencies:
       '@microsoft/api-extractor': 7.52.8
-      '@vue/language-core': 3.4.1
+      '@vue/language-core': 3.4.2
       esbuild: 0.27.2
       rolldown: 1.5.0
       rollup: 4.55.1
@@ -3054,9 +3054,9 @@ snapshots:
       punycode: 2.3.1
     optional: true
 
-  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)):
+  vite-plugin-dts@5.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.2)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0)):
     dependencies:
-      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.1)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
+      unplugin-dts: 1.1.2(@microsoft/api-extractor@7.52.8)(@vue/language-core@3.4.2)(esbuild@0.27.2)(rolldown@1.5.0)(rollup@4.55.1)(supports-color@8.1.1)(typescript@7.0.2)(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))
     optionalDependencies:
       '@microsoft/api-extractor': 7.52.8
       rollup: 4.55.1
@@ -3099,10 +3099,10 @@ snapshots:
 
   vscode-uri@3.1.0: {}
 
-  vue-tsc@3.4.1(typescript@7.0.2):
+  vue-tsc@3.4.2(typescript@7.0.2):
     dependencies:
       '@volar/typescript': 2.4.33(typescript@7.0.2)
-      '@vue/language-core': 3.4.1
+      '@vue/language-core': 3.4.2
       typescript: 7.0.2
 
   vue@3.5.47(typescript@7.0.2):
