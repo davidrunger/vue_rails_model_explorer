@@ -35,7 +35,7 @@ importers:
         version: 6.1.2(vite@8.4.4(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))(vue@3.5.48(typescript@7.1.2))
       '@vue/language-plugin-pug':
         specifier: ^3.0.0
-        version: 3.4.3
+        version: 3.4.4
       prettier:
         specifier: ^3.5.3
         version: 3.10.3
@@ -953,8 +953,8 @@ packages:
   '@vue/language-core@3.4.4':
     resolution: {integrity: sha512-FOsM2fR/K2twyC29ZfMvAf2ldW7w5N+GX7pL7n4oyi9bJDvMC7HKLSBUq8CdKUPtcBnqlS4jC9dD1MPa0oGB2Q==}
 
-  '@vue/language-plugin-pug@3.4.3':
-    resolution: {integrity: sha512-CqlFCivw3HUE473KSBuoWv6fSzyrNaOu1n8EuxVa9Ngr66AF+eGoiUt0WlugD/EsyH/+ULGkATRLfeTIO4lUiw==}
+  '@vue/language-plugin-pug@3.4.4':
+    resolution: {integrity: sha512-fsHnatpLnTqIu7viiTnIHpklfuoHUHOMTedEclV5ALvsceqgWU5D1SxUQz/++xE55+uce0GHbprqQFzZBGEEyw==}
 
   '@vue/reactivity@3.5.48':
     resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
@@ -2338,9 +2338,9 @@ snapshots:
       path-browserify: 1.0.1
       picomatch: 4.0.7
 
-  '@vue/language-plugin-pug@3.4.3':
+  '@vue/language-plugin-pug@3.4.4':
     dependencies:
-      '@volar/source-map': 2.4.34
+      '@volar/source-map': 2.4.35
       muggle-string: 0.4.1
       pug-lexer: 5.0.1
       pug-parser: 6.0.0
