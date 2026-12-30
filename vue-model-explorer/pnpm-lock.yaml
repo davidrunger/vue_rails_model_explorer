@@ -35,7 +35,7 @@ importers:
         version: 6.1.2(vite@8.4.6(esbuild@0.27.2)(jiti@2.7.0)(sass@1.109.0))(vue@3.5.48(typescript@7.1.2))
       '@vue/language-plugin-pug':
         specifier: ^3.0.0
-        version: 3.4.4
+        version: 3.4.5
       prettier:
         specifier: ^3.5.3
         version: 3.10.3
@@ -916,6 +916,9 @@ packages:
   '@volar/source-map@2.4.35':
     resolution: {integrity: sha512-nu5HHN/pgQQfYAi7pKanGHva9Tp/k/uKSsHF5iMM1Z2NZLd6jUrZvqbYqoph7EHn4Tp/IENDDB++gGicyPxXiA==}
 
+  '@volar/source-map@2.5.0-alpha.3':
+    resolution: {integrity: sha512-mygjWzsByJmlXUGYZeURQ6R1keyOyTY/M9y9M/Wkfp7nxtvgyct04OGBi3qyocpV3PxSa5JQD+IHJJvbj6CunQ==}
+
   '@volar/typescript@2.4.28':
     resolution: {integrity: sha512-Ja6yvWrbis2QtN4ClAKreeUZPVYMARDYZl9LMEv1iQ1QdepB6wn0jTRxA9MftYmYa4DQ4k/DaSZpFPUfxl8giw==}
     peerDependencies:
@@ -947,8 +950,8 @@ packages:
   '@vue/language-core@3.4.4':
     resolution: {integrity: sha512-FOsM2fR/K2twyC29ZfMvAf2ldW7w5N+GX7pL7n4oyi9bJDvMC7HKLSBUq8CdKUPtcBnqlS4jC9dD1MPa0oGB2Q==}
 
-  '@vue/language-plugin-pug@3.4.4':
-    resolution: {integrity: sha512-fsHnatpLnTqIu7viiTnIHpklfuoHUHOMTedEclV5ALvsceqgWU5D1SxUQz/++xE55+uce0GHbprqQFzZBGEEyw==}
+  '@vue/language-plugin-pug@3.4.5':
+    resolution: {integrity: sha512-IBg/dEoTTJvI6ducdLj+jSOMu50QagQcM+ERtelMdFNCvRWuBQ/u9EKwkVAGnYZsezq3Mv2wnk196bFYNLPR6Q==}
 
   '@vue/reactivity@3.5.48':
     resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
@@ -2270,6 +2273,8 @@ snapshots:
 
   '@volar/source-map@2.4.35': {}
 
+  '@volar/source-map@2.5.0-alpha.3': {}
+
   '@volar/typescript@2.4.28(typescript@7.1.2)':
     dependencies:
       '@volar/language-core': 2.4.28
@@ -2328,9 +2333,9 @@ snapshots:
       path-browserify: 1.0.1
       picomatch: 4.0.7
 
-  '@vue/language-plugin-pug@3.4.4':
+  '@vue/language-plugin-pug@3.4.5':
     dependencies:
-      '@volar/source-map': 2.4.35
+      '@volar/source-map': 2.5.0-alpha.3
       muggle-string: 0.4.1
       pug-lexer: 5.0.1
       pug-parser: 6.0.0
